@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { HomePage } from "@/components/sites/cocinaconconchi/home-page";
-import { PRICE, SITE_URL, asset } from "@/lib/config";
+import { BRAND, PRICE, SITE_URL, asset } from "@/lib/config";
 
 const title = "Grandma Conchi's Recipe Book — 100 village recipes from the Sierra de Gredos";
 const description =
@@ -21,7 +21,7 @@ const jsonLd = {
   name: "Grandma Conchi's Recipe Book",
   description,
   image: [new URL(asset("cover-1.jpg"), SITE_URL).toString()],
-  brand: { "@type": "Brand", name: "Cocina con Conchi · The recipe book" },
+  brand: { "@type": "Brand", name: `${BRAND} · The recipe book` },
   offers: {
     "@type": "Offer",
     price: PRICE.amount,

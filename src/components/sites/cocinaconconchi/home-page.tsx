@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- source markup is reproduced 1:1; next/image would change it */
 import Link from "next/link";
-import { CONTACT_EMAIL, CONTACT_SUBJECT, YOUTUBE_URL, CHECKOUT_URL, PRICE, asset, mailto } from "@/lib/config";
+import { BRAND, CONTACT_EMAIL, CONTACT_SUBJECT, YOUTUBE_URL, CHECKOUT_URL, PRICE, asset, mailto } from "@/lib/config";
 import { BuyButton, CheckIcon } from "./buy-button";
 import { RealPagesCarousel, RecipeSpread, ReviewsCarousel } from "./carousels";
 import { BOOK_TITLE, chapters, dishes, faqs, gifts, numbers, recipeOrder, steps } from "./content";
@@ -371,10 +371,10 @@ function SiteFooter() {
     <footer>
       <div className="w">
         <Link className="sf-name" href="/">
-          Cocina con Conchi
+          {BRAND}
         </Link>
         <div className="sf-social">
-          <a className="sf-yt" href={YOUTUBE_URL} target="_blank" rel="noopener" aria-label="Cocina con Conchi on YouTube">
+          <a className="sf-yt" href={YOUTUBE_URL} target="_blank" rel="noopener" aria-label={`${BRAND} on YouTube`}>
             <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
               <path
                 fill="currentColor"
@@ -391,7 +391,7 @@ function SiteFooter() {
           <Link href="/privacy">Privacy</Link>
           <Link href="/legal">Legal notice</Link>
         </nav>
-        <p className="nm">© 2026 Cocina con Conchi</p>
+        <p className="nm">© 2026 {BRAND}</p>
         <p className="sm">For general information only: not a substitute for a doctor’s advice or food safety regulations.</p>
       </div>
     </footer>

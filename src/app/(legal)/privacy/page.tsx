@@ -1,4 +1,5 @@
 import { LegalShell, Mail, legalMetadata } from "@/components/sites/cocinaconconchi/legal-shell";
+import { BRAND } from "@/lib/config";
 
 export const metadata = legalMetadata("Privacy policy", "Privacy policy");
 
@@ -6,7 +7,7 @@ export default function Page() {
   return (
     <LegalShell title="Privacy policy">
       <p>
-        Data controller: Cocina con Conchi. Email: <Mail />.
+        Data controller: {BRAND}. Email: <Mail />.
       </p>
       <h2>What data we process</h2>
       <p>

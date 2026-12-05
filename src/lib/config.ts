@@ -3,6 +3,9 @@
  * Change a value once and every button, link and meta tag follows.
  */
 
+/** Company name shown in the footer, top bar, legal pages and structured data. */
+export const BRAND = "Cocina con Lidi";
+
 /** Payhip checkout for "El recetario de la abuela Conchi". Every buy button points here. */
 export const CHECKOUT_URL = "https://payhip.com/buy?link=jJHRT";
 
@@ -19,6 +22,9 @@ export const YOUTUBE_URL = "https://www.youtube.com/@CocinaconConchi";
 
 /** Public origin of the deployed site: canonical URL, Open Graph URLs and JSON-LD. */
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.cocinaconconchi.com";
+
+/** Host name of SITE_URL as written in the legal notice, e.g. www.example.com. */
+export const SITE_HOST = new URL(SITE_URL).host;
 
 /** Price shown on every button and in the structured data. */
 export const PRICE = { old: "€40", now: "€18", amount: "18.00", currency: "EUR" } as const;

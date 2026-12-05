@@ -1,4 +1,5 @@
 import { LegalShell, Mail, legalMetadata } from "@/components/sites/cocinaconconchi/legal-shell";
+import { BRAND } from "@/lib/config";
 
 export const metadata = legalMetadata("Terms of sale", "Terms of sale");
 
@@ -7,7 +8,7 @@ export default function Page() {
     <LegalShell title="Terms of sale">
       <h2>Who sells it</h2>
       <p>
-        Grandma Conchi’s Recipe Book is sold through Payhip, which acts as the seller (registered merchant or “merchant of record”): it charges you, issues your invoice and applies the taxes. Its details appear in the payment window and on the invoice. The recipe book and this website belong to Cocina con Conchi. Email: <Mail /> (“we”).
+        Grandma Conchi’s Recipe Book is sold through Payhip, which acts as the seller (registered merchant or “merchant of record”): it charges you, issues your invoice and applies the taxes. Its details appear in the payment window and on the invoice. The recipe book and this website belong to {BRAND}. Email: <Mail /> (“we”).
       </p>
       <h2>What you are buying</h2>
       <p>

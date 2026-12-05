@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { CONTACT_EMAIL, mailto } from "@/lib/config";
+import { BRAND, CONTACT_EMAIL, mailto } from "@/lib/config";
 import { BOOK_TITLE } from "./content";
 
 /** Contact address as a mail link, used inside legal copy. */
@@ -18,7 +18,7 @@ export function LegalShell({ title, children, aiNote = false }: { title: string;
       <nav className="top">
         <div className="wrap">
           <Link className="brand" href="/">
-            Cocina con Conchi · The recipe book
+            {BRAND} · The recipe book
           </Link>
           <div className="links">
             <Link href="/#inside">What’s included</Link>
