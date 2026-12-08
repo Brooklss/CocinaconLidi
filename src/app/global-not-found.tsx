@@ -4,6 +4,7 @@ import { LegalShell } from "@/components/sites/cocinaconconchi/legal-shell";
 import { asset } from "@/lib/config";
 import { BOOK_TITLE } from "@/components/sites/cocinaconconchi/content";
 import "@/components/sites/cocinaconconchi/legal.css";
+import "@/components/sites/cocinaconconchi/fx.css";
 
 export const metadata: Metadata = {
   title: `Esta página no existe — ${BOOK_TITLE}`,

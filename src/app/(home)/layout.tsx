@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { COVER_IMAGE, SITE_URL, XMAS_UNTIL, asset } from "@/lib/config";
+import { FX_BOOT_SCRIPT } from "@/components/sites/cocinaconconchi/fx-boot";
 import "@/components/sites/cocinaconconchi/home.css";
+import "@/components/sites/cocinaconconchi/fx.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,6 +23,8 @@ export default function HomeLayout({ children }: Readonly<{ children: React.Reac
             __html: `if(Date.now()<Date.parse(${JSON.stringify(XMAS_UNTIL)}))document.documentElement.classList.add('xmas')`,
           }}
         />
+        {/* Scroll animations: switched on before first paint so revealed content never flashes. */}
+        <script dangerouslySetInnerHTML={{ __html: FX_BOOT_SCRIPT }} />
       </head>
       <body>{children}</body>
     </html>

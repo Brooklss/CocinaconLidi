@@ -20,7 +20,7 @@ export function RecipeSpread() {
   const turn = (dir: 1 | -1) => scrollStep(dir, (t) => t.clientWidth);
 
   return (
-    <div>
+    <div data-rv="left">
       <p className="swh">Desliza →</p>
       <div className="spread car" ref={ref}>
         {recipePages.map((p) => (
@@ -55,7 +55,7 @@ export function RealPagesCarousel() {
 
   return (
     <>
-      <div className="lk" ref={ref}>
+      <div className="lk" ref={ref} data-rv>
         {realPages.map((p) => (
           <figure key={p.file}>
             <ZoomLink href={asset(p.file)}>
@@ -85,7 +85,7 @@ export function ReviewsCarousel() {
     scrollStep(dir, (t) => (t.querySelector("figure")?.getBoundingClientRect().width ?? 0) + 18);
 
   return (
-    <div className="revs">
+    <div className="revs" data-rv>
       <div className="rv" tabIndex={0} role="region" aria-label="Opiniones de los lectores" ref={ref}>
         {reviews.map((r) => (
           <figure key={r.name + r.place}>

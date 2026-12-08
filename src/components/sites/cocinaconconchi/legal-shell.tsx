@@ -10,7 +10,7 @@ export function Mail() {
 
 /**
  * Shared frame of /legal, /privacy, /refund, /terms and the 404: sticky top bar, the document, the dark footer.
- * The top-bar anchors (#inside, #about, #faq, #buy) are kept exactly as the source has them.
+ * The top-bar links jump to the matching home-page sections.
  */
 export function LegalShell({
   title,
@@ -31,11 +31,11 @@ export function LegalShell({
             {BRAND} · El recetario
           </Link>
           <div className="links">
-            <Link href="/#inside">Qué incluye</Link>
-            <Link href="/#about">Sobre Conchi</Link>
-            <Link href="/#faq">Preguntas</Link>
+            <Link href="/#por-dentro">Qué incluye</Link>
+            <Link href="/#mensaje">Sobre Conchi</Link>
+            <Link href="/#preguntas">Preguntas</Link>
           </div>
-          <Link className="btn" href="/#buy">
+          <Link className="btn" href="/#comprar">
             Quiero el recetario
           </Link>
         </div>

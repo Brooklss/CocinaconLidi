@@ -14,6 +14,11 @@ title mention). The cover is `portada-despensa.webp`, set once as `COVER_IMAGE` 
 **Checkout:** Payhip by default. A Stripe scaffold is in place (`/api/checkout`, `/api/stripe/webhook`, `/gracias`,
 `src/lib/stripe.ts`, `.env.example`); set `NEXT_PUBLIC_CHECKOUT_PROVIDER=stripe` plus the Stripe keys to switch.
 
+**Motion and mobile polish (2026-12-08):** `fx.css` + `scroll-fx.tsx` add scroll reveals (`data-rv` markers), a
+reading-progress bar, count-up numbers, a hero entrance and cover tilt, hover/press states, an exclusive FAQ that
+slides open, and small-screen fixes (320px hero, legal top bar and footer). All motion is off under
+`prefers-reduced-motion`, and content stays visible if the script never runs (`fx-boot.ts`).
+
 ## Route map
 
 | Source | Local route | Files |

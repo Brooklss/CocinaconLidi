@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_URL, asset } from "@/lib/config";
 import "@/components/sites/cocinaconconchi/legal.css";
+import "@/components/sites/cocinaconconchi/fx.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

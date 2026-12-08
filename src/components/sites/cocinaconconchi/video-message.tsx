@@ -10,7 +10,7 @@ export function VideoMessage() {
   const [controls, setControls] = useState(false);
 
   return (
-    <div className="video">
+    <div className="video" data-rv="zoom">
       <video
         ref={videoRef}
         preload="none"
