@@ -1,29 +1,26 @@
 import type { ReactNode } from "react";
 
-/**
- * Copy and media lists of https://www.cocinaconconchi.com/, in source order, translated into English.
- * (The images themselves — covers, book pages — and the video stay in Spanish.)
- */
+/** Copy and media lists of https://www.cocinaconconchi.com/, verbatim and in source order. */
 
-export const BOOK_TITLE = "Grandma Conchi's Recipe Book";
+export const BOOK_TITLE = "El recetario de la abuela Conchi";
 
 export const dishes: { file: string; name: string }[] = [
-  { file: "plato-003-v.jpg", name: "Castilian chickpea stew" },
-  { file: "plato-023-v.jpg", name: "Spanish potato omelette" },
+  { file: "plato-003-v.jpg", name: "Cocido castellano" },
+  { file: "plato-023-v.jpg", name: "Tortilla de patatas" },
   { file: "plato-058-v.jpg", name: "Torrijas" },
-  { file: "plato-062-v.jpg", name: "Stew croquettes" },
-  { file: "plato-004-v.jpg", name: "Lentils with chorizo" },
-  { file: "plato-070-v.jpg", name: "Egg flan" },
-  { file: "plato-030-v.jpg", name: "Flamenco-style eggs" },
-  { file: "plato-045-v.jpg", name: "Grandma's meatballs" },
-  { file: "plato-069-v.jpg", name: "Rice pudding" },
-  { file: "plato-095-v.jpg", name: "Salamanca hornazo" },
-  { file: "plato-014-v.jpg", name: "Garlic soup" },
-  { file: "plato-055-v.jpg", name: "Hake in green sauce" },
-  { file: "plato-034-v.jpg", name: "Stuffed eggs" },
-  { file: "plato-077-v.jpg", name: "Village sponge cake" },
-  { file: "plato-043-v.jpg", name: "Oxtail stew" },
-  { file: "plato-028-v.jpg", name: "Baker's potatoes" },
+  { file: "plato-062-v.jpg", name: "Croquetas de cocido" },
+  { file: "plato-004-v.jpg", name: "Lentejas con chorizo" },
+  { file: "plato-070-v.jpg", name: "Flan de huevo" },
+  { file: "plato-030-v.jpg", name: "Huevos a la flamenca" },
+  { file: "plato-045-v.jpg", name: "Albóndigas de la abuela" },
+  { file: "plato-069-v.jpg", name: "Arroz con leche" },
+  { file: "plato-095-v.jpg", name: "Hornazo de Salamanca" },
+  { file: "plato-014-v.jpg", name: "Sopa de ajo" },
+  { file: "plato-055-v.jpg", name: "Merluza en salsa verde" },
+  { file: "plato-034-v.jpg", name: "Huevos rellenos" },
+  { file: "plato-077-v.jpg", name: "Bizcocho de pueblo" },
+  { file: "plato-043-v.jpg", name: "Rabo de toro" },
+  { file: "plato-028-v.jpg", name: "Patatas panaderas" },
 ];
 
 export const recipePages: { file: string; page: number }[] = [
@@ -34,146 +31,147 @@ export const recipePages: { file: string; page: number }[] = [
 ];
 
 export const recipeOrder: ReactNode[] = [
-  <><strong>A photo of the finished dish</strong>, so you know how it should look.</>,
-  <><strong>How many it serves and how long it takes</strong>, right at the top.</>,
-  <><strong>The ingredients with exact measurements</strong>: grams, millilitres and spoonfuls, nothing “by eye”.</>,
-  <><strong>Step by step, in order</strong>, with the heat and the minutes for each step.</>,
-  <><strong>Why it works</strong>, and <strong>what to do if something goes wrong</strong>.</>,
-  <><strong>Swaps and variations</strong>, plus <strong>how to store it</strong> and how many days it keeps.</>,
+  <><strong>La foto del plato terminado</strong>, para saber cómo tiene que quedar.</>,
+  <><strong>Para cuántos es y cuánto tarda</strong>, arriba del todo.</>,
+  <><strong>Los ingredientes con su medida exacta</strong>: gramos, mililitros y cucharadas, nada «a ojo».</>,
+  <><strong>El paso a paso, en orden</strong>, con el fuego y los minutos de cada paso.</>,
+  <><strong>Por qué sale bien</strong>, y <strong>qué hacer si algo sale mal</strong>.</>,
+  <><strong>Cambios y variantes</strong>, y <strong>cómo se guarda</strong> y cuántos días aguanta.</>,
 ];
 
 export const numbers: { n: string; label: string }[] = [
-  { n: "100", label: "recipes in 9 chapters" },
-  { n: "359", label: "pages" },
-  { n: "331", label: "cooking tips" },
-  { n: "3", label: "bonus books" },
+  { n: "100", label: "recetas en 9 capítulos" },
+  { n: "359", label: "páginas" },
+  { n: "331", label: "trucos de cocina" },
+  { n: "3", label: "libros de regalo" },
 ];
 
 export const chapters: { title: string; dishes: string; count: string; page: string }[] = [
-  { title: "Legumes and stews", dishes: "Castilian chickpea stew, lentils with chorizo, La Granja butter beans", count: "13 recipes", page: "10" },
-  { title: "Soups and broths", dishes: "Garlic soup, stockpot broth, cream of pumpkin", count: "9 recipes", page: "55" },
-  { title: "Potatoes, vegetables and eggs", dishes: "One-flip potato omelette, paprika mashed potatoes, Castilian pisto", count: "12 recipes", page: "83" },
-  { title: "Meat, game and the pig slaughter", dishes: "Oxtail stew, Grandma's meatballs, garlic rabbit", count: "13 recipes", page: "121" },
-  { title: "Fish and salt cod", dishes: "Rioja-style salt cod, hake in green sauce, battered cod strips", count: "9 recipes", page: "168" },
-  { title: "Using it up: stale bread and leftovers", dishes: "Shepherd's migas, torrijas, stew croquettes", count: "12 recipes", page: "200" },
-  { title: "Village sweets and desserts", dishes: "Rice pudding, egg flan, aniseed doughnuts", count: "12 recipes", page: "239" },
-  { title: "The pantry: preserves and quince paste", dishes: "Quince paste, homemade tomato sauce, roasted peppers", count: "8 recipes", page: "277" },
-  { title: "Feast days", dishes: "Salamanca hornazo, almond soup, Three Kings' cake", count: "12 recipes", page: "302" },
+  { title: "Legumbres y guisos", dishes: "Cocido castellano, lentejas con chorizo, judiones de La Granja", count: "13 recetas", page: "10" },
+  { title: "Sopas y caldos", dishes: "Sopa de ajo, caldo de puchero, crema de calabaza", count: "9 recetas", page: "55" },
+  { title: "Patatas, huerta y huevos", dishes: "Tortilla de una vuelta, patatas revolconas, pisto castellano", count: "12 recetas", page: "83" },
+  { title: "Carnes, caza y la matanza", dishes: "Rabo de toro, albóndigas de la abuela, conejo al ajillo", count: "13 recetas", page: "121" },
+  { title: "Pescados y bacalao", dishes: "Bacalao a la riojana, merluza en salsa verde, soldaditos de Pavía", count: "9 recetas", page: "168" },
+  { title: "Aprovechamiento: pan duro y sobras", dishes: "Migas de pastor, torrijas, croquetas de cocido", count: "12 recetas", page: "200" },
+  { title: "Dulces y postres del pueblo", dishes: "Arroz con leche, flan de huevo, rosquillas de anís", count: "12 recetas", page: "239" },
+  { title: "La despensa: conservas y membrillo", dishes: "Dulce de membrillo, tomate frito casero, pimientos asados", count: "8 recetas", page: "277" },
+  { title: "Días de fiesta", dishes: "Hornazo de Salamanca, sopa de almendras, rosco de Reyes", count: "12 recetas", page: "302" },
 ];
 
 export const realPages: { file: string; caption: string }[] = [
-  { file: "mira-p003-4227a3e6.jpg", caption: "Conchi's letter" },
-  { file: "mira-p005-e626cb45.jpg", caption: "Conchi's pantry" },
-  { file: "mira-p022-343cf86e.jpg", caption: "Stewed lentils" },
-  { file: "mira-p023-c1b00837.jpg", caption: "…and its recipe page" },
-  { file: "mira-p216-477af860.jpg", caption: "Stew croquettes" },
-  { file: "mira-p217-d87840c7.jpg", caption: "…and its recipe page" },
-  { file: "mira-p243-5afd92ba.jpg", caption: "Egg flan" },
-  { file: "mira-p244-441ca00e.jpg", caption: "…and its recipe page" },
+  { file: "mira-p003-4227a3e6.jpg", caption: "La carta de Conchi" },
+  { file: "mira-p005-e626cb45.jpg", caption: "La despensa de Conchi" },
+  { file: "mira-p022-343cf86e.jpg", caption: "Lentejas estofadas" },
+  { file: "mira-p023-c1b00837.jpg", caption: "…y su página de receta" },
+  { file: "mira-p216-477af860.jpg", caption: "Croquetas de cocido" },
+  { file: "mira-p217-d87840c7.jpg", caption: "…y su página de receta" },
+  { file: "mira-p243-5afd92ba.jpg", caption: "Flan de huevo" },
+  { file: "mira-p244-441ca00e.jpg", caption: "…y su página de receta" },
   { file: "mira-p204-094f1a65.jpg", caption: "Torrijas" },
-  { file: "mira-p205-6b08b4ac.jpg", caption: "…and its recipe page" },
-  { file: "mira-p345-8feca384.jpg", caption: "If something goes wrong: the troubleshooting index" },
+  { file: "mira-p205-6b08b4ac.jpg", caption: "…y su página de receta" },
+  { file: "mira-p345-8feca384.jpg", caption: "Si algo sale mal: el índice de fallos" },
 ];
 
 export const gifts: { file: string; title: string; text: string }[] = [
   {
     file: "regalo-1-6d2b37d6.jpg",
-    title: "The money-saving guide",
-    text: "How to shop smarter, use up leftovers and spend less on electricity and gas. With what each dish costs.",
+    title: "La guía de ahorro",
+    text: "Cómo comprar mejor, aprovechar las sobras y gastar menos luz y gas. Con lo que cuesta cada plato.",
   },
   {
     file: "regalo-2-a22b9b9e.jpg",
-    title: "The 4-week menu",
-    text: "Lunch and dinner for two through autumn and winter, with the shopping list for every week.",
+    title: "El menú de 4 semanas",
+    text: "Comida y cena para dos en otoño e invierno, con la lista de la compra de cada semana.",
   },
   {
     file: "regalo-3-73b70872.jpg",
-    title: "The seasonal calendar",
-    text: "What to buy each month, when it's usually cheapest, and what to cook with it.",
+    title: "El calendario de temporada",
+    text: "Qué comprar cada mes, cuando suele estar más barato, y qué guisar con ello.",
   },
 ];
 
 export const reviews: { quote: string; name: string; place: string }[] = [
   {
-    quote: "“I loved it. Lots of the recipes remind me of what my mother cooked when we were little. I've already made the lentils and they came out delicious.”",
+    quote: "“Me ha encantado. Muchas recetas me recuerdan a lo que cocinaba mi madre cuando éramos pequeños. Ya he hecho las lentejas y salieron buenísimas.”",
     name: "María del Carmen G.",
     place: "Ávila",
   },
   {
-    quote: "“At last, a recipe book with normal food, the kind we've always eaten. No strange ingredients or things that are hard to find.”",
+    quote: "“Por fin un recetario con comida normal, de la que hemos comido toda la vida. Sin ingredientes raros ni cosas difíciles de encontrar.”",
     name: "José Luis R.",
     place: "Salamanca",
   },
   {
-    quote: "“I'm from a village in Ávila and I was so happy to find recipes we used to make at home. It brought back lovely memories.”",
+    quote: "“Soy de un pueblo de Ávila y me ha hecho mucha ilusión encontrar recetas que se preparaban en mi casa. Me ha traído muy buenos recuerdos.”",
     name: "Teresa G.",
     place: "Arenas de San Pedro",
   },
   {
-    quote: "“My grandmother made potatoes very like the ones in here. I'd spent years trying to remember how she made them. What a joy to find them.”",
+    quote: "“Mi abuela hacía unas patatas parecidas a las que salen aquí. Llevaba años intentando acordarme de cómo las preparaba. Qué alegría encontrarlas.”",
     name: "Rosario F.",
     place: "Talavera de la Reina",
   },
   {
-    quote: "“I gave it to my daughter because she's always asking how I make our family dishes. Now she can learn without having to ring me every five minutes.”",
+    quote: "“Se lo regalé a mi hija porque siempre me pregunta cómo hago los platos de casa. Así puede ir aprendiendo sin tener que llamarme cada dos por tres.”",
     name: "Isabel C.",
     place: "Valladolid",
   },
   {
-    quote: "“What I like most is that you can make these recipes any day, with whatever you have at home. No complicating your life. It makes cooking a pleasure.”",
+    quote: "“Lo que más me gusta es que son recetas que se pueden hacer cualquier día, con lo que tienes en casa. Nada de complicarse la vida. Así da gusto cocinar.”",
     name: "Carmen M.",
     place: "Zamora",
   },
   {
-    quote: "“There are dishes my mother made when we were small that you hardly ever see now. I loved finding those recipes again, explained so simply.”",
+    quote: "“Hay platos que hacía mi madre cuando éramos pequeños y que ya casi no se ven. Me ha encantado volver a encontrar esas recetas explicadas de forma tan sencilla.”",
     name: "Antonio G.",
     place: "Valladolid",
   },
   {
-    quote: "“I'm 68 and I've cooked all my life, but it's always good to be reminded of a little trick. Some recipes are excellent and others I'd completely forgotten.”",
+    quote: "“Tengo 68 años y llevo toda la vida cocinando, pero siempre viene bien recordar algún truquillo. Hay recetas muy buenas y otras que tenía completamente olvidadas.”",
     name: "Pilar S.",
     place: "Toledo",
   },
   {
-    quote: "“It's lovely to find an old-fashioned recipe book, with spoon dishes, stews and the food we grew up with. And everything is explained without any fuss.”",
+    quote: "“Se agradece encontrar un recetario de los de antes, con platos de cuchara, guisos y comidas de toda la vida. Además, está todo explicado sin complicaciones.”",
     name: "Mercedes R.",
     place: "Cuenca",
   },
 ];
 
+/* Titles and questions keep the source's non-breaking spaces ( ), which control their line breaks. */
 export const steps: { title: string; text: string }[] = [
-  { title: "Buy securely", text: "Press the button and the payment page opens. Pay by card or PayPal." },
-  { title: "Download it instantly", text: "When you finish, the download button appears, and you also get an email with the link." },
-  { title: "Use it whenever you like", text: "On your phone, tablet or computer, or print it at home." },
+  { title: "Compra de forma segura", text: "Pulsa el botón y se abre la página de pago. Paga con tarjeta o PayPal." },
+  { title: "Descárgalo al momento", text: "Al terminar aparece el botón de descarga, y te llega también un correo con el enlace." },
+  { title: "Úsalo cuando quieras", text: "En el móvil, la tableta o el ordenador, o imprímelo en casa." },
 ];
 
 export const faqs: { q: string; a: string }[] = [
   {
-    q: "I've never bought anything online. Is it difficult?",
-    a: "No. You press the buy button and the payment page opens: you enter your email, choose card or PayPal and pay. The button to download the book appears straight away, and you also get an email with the link.",
+    q: "Nunca he comprado nada por internet, ¿es difícil?",
+    a: "No. Pulsas el botón de comprar y se abre la página de pago: pones tu correo, eliges tarjeta o PayPal y pagas. Al momento aparece el botón para descargar el libro, y te llega también un correo con el enlace.",
   },
   {
-    q: "How do I get it after paying?",
-    a: "As soon as you pay, the download button appears in the same window. You also get an email with the link, so you have it saved and can download it whenever you want.",
+    q: "¿Cómo lo recibo después de pagar?",
+    a: "Nada más pagar, en la misma ventana aparece el botón para descargarlo. Además te llega un correo con el enlace, para que lo tengas guardado y lo puedas descargar siempre que quieras.",
   },
   {
-    q: "What exactly do I get?",
-    a: "A PDF ebook with the 100 recipes, the kitchen cheat sheet (one page with the most-used times and measurements) and three gifts, also as PDFs: the money-saving guide, the 4-week menu with its shopping lists and the seasonal calendar. You can read it on your phone, tablet or computer, and print it at home.",
+    q: "¿Qué es exactamente lo que recibo?",
+    a: "Un libro digital en PDF con las 100 recetas, la chuleta de la cocina (una hoja con los tiempos y medidas que más se usan) y tres regalos, también en PDF: la guía de ahorro, el menú de 4 semanas con su lista de la compra y el calendario de temporada. Se lee en el teléfono, la tableta o el ordenador, y se puede imprimir en casa.",
   },
   {
-    q: "How do I open it on my phone?",
-    a: "When you finish paying, tap the download button and the book is saved to your phone, usually in the “Downloads” or “Files” folder. Then just tap it to open it, as you would a photo.",
+    q: "¿Cómo lo abro en el móvil?",
+    a: "Al terminar de pagar, toca el botón de descarga y el libro se guarda en el teléfono, normalmente en la carpeta de «Descargas» o «Archivos». Después solo tienes que tocarlo para abrirlo, como abrirías una foto.",
   },
   {
-    q: "Can I give it to my mother or father?",
-    a: "Yes. Buy it yourself and forward them the email with the download link, or open it for them on their phone or tablet.",
+    q: "¿Puedo regalárselo a mi madre o a mi padre?",
+    a: "Sí. Cómpralo tú y reenvíale el correo con el enlace de descarga, o ábreselo tú mismo en su móvil o su tableta.",
   },
   {
-    q: "Can I print it?",
-    a: "Yes, the book is also designed to be printed at home, in full or one recipe at a time, on any ordinary printer.",
+    q: "¿Lo puedo imprimir?",
+    a: "Sí, el libro está pensado también para imprimirse en casa, entero o receta a receta, en cualquier impresora normal.",
   },
   {
-    q: "How do I pay?",
-    a: "By card or PayPal. Payment is handled by Payhip, a secure payment platform: we never see your card details.",
+    q: "¿Cómo se paga?",
+    a: "Con tarjeta o PayPal. El cobro lo gestiona Payhip, una plataforma de pagos segura: nosotros nunca vemos los datos de tu tarjeta.",
   },
 ];

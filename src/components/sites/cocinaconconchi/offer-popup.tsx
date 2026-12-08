@@ -2,13 +2,13 @@
 
 /* eslint-disable @next/next/no-img-element */
 import { useCallback, useEffect, useState } from "react";
-import { CHECKOUT_URL, PRICE, asset } from "@/lib/config";
+import { CHECKOUT_URL, COVER_IMAGE, PRICE, asset } from "@/lib/config";
 
 const SEEN_KEY = "popVisto";
 
 /**
  * Launch-price popup. Computer: after 6 s. Phone (≤820 px): once half the page has been scrolled.
- * Shown once per tab (sessionStorage); closes with ×, "No, thanks", a backdrop click, Escape or the CTA.
+ * Shown once per tab (sessionStorage); closes with ×, «No, gracias», a backdrop click, Escape or the CTA.
  * The `xo` / `xn` spans swap to the Christmas copy while <html> has the `xmas` class.
  */
 export function OfferPopup() {
@@ -60,37 +60,37 @@ export function OfferPopup() {
       id="pop"
       role="dialog"
       aria-modal="true"
-      aria-label="Launch price"
+      aria-label="Precio de lanzamiento"
       onClick={(e) => {
         if (e.target === e.currentTarget) close();
       }}
     >
       <div className="bx">
-        <button type="button" className="x" aria-label="Close" onClick={close}>
+        <button type="button" className="x" aria-label="Cerrar" onClick={close}>
           ×
         </button>
         <div className="k">
-          <span className="xo">Launch offer</span>
-          <span className="xn">Christmas Special</span>
+          <span className="xo">Oferta de lanzamiento</span>
+          <span className="xn">Especial Navidad</span>
         </div>
         <h2>
-          <span className="xo">Claim your launch price</span>
-          <span className="xn">This year, give the recipes of a lifetime</span>
+          <span className="xo">Reclama tu precio de lanzamiento</span>
+          <span className="xn">Este año, regala las recetas de toda la vida</span>
         </h2>
         <span className="rpop">
-          <img src={asset("cover-1.jpg")} alt="" />
+          <img src={asset(COVER_IMAGE)} alt="" />
           <i></i>
           <b></b>
         </span>
         <p className="pp">
-          <b>{PRICE.now}</b> instead of {PRICE.old}
+          <b>{PRICE.now}</b> en lugar de {PRICE.old}
         </p>
         <div style={{ height: 14 }}></div>
         <a className="btn" href={CHECKOUT_URL} onClick={close}>
-          Claim my offer
+          Reclamar mi oferta
         </a>
         <button type="button" className="no" onClick={close}>
-          No, thanks
+          No, gracias
         </button>
       </div>
     </div>

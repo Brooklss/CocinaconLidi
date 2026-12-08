@@ -2,7 +2,7 @@
 
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from "react";
-import { asset } from "@/lib/config";
+import { COVER_IMAGE, asset } from "@/lib/config";
 import { BuyButton } from "./buy-button";
 import { BOOK_TITLE } from "./content";
 
@@ -46,16 +46,16 @@ export function StickyBuyBar() {
 
   return (
     <>
-      <div ref={barRef} className={off ? "mbar bb off" : "mbar bb"} role="region" aria-label="Buy the recipe book">
-        <img className="bb-cover" src={asset("portada.jpg")} alt="" width={38} height={52} loading="lazy" decoding="async" />
+      <div ref={barRef} className={off ? "mbar bb off" : "mbar bb"} role="region" aria-label="Comprar el recetario">
+        <img className="bb-cover" src={asset(COVER_IMAGE)} alt="" width={38} height={52} loading="lazy" decoding="async" />
         <div className="bb-text">
           <b>
             <span className="lg">{BOOK_TITLE}</span>
-            <span className="sm">Recipe book</span>
+            <span className="sm">El recetario</span>
           </b>
-          <small>100 recipes + 3 gifts</small>
+          <small>100 recetas + 3 regalos</small>
         </div>
-        <BuyButton label="I want it" />
+        <BuyButton label="Lo quiero" />
       </div>
       <noscript dangerouslySetInnerHTML={{ __html: "<style>.mbar.bb.off{transform:none;visibility:visible}</style>" }} />
     </>

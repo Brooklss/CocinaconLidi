@@ -7,44 +7,44 @@ import { columnGap, useScrollNav } from "@/hooks/use-scroll-nav";
 import { ZoomLink } from "./lightbox";
 import { realPages, recipePages, reviews } from "./content";
 
-/** "Open any recipe": a whole recipe two pages at a time; the arrows turn a full view. */
+/** «Abre cualquier receta»: a whole recipe two pages at a time; the arrows turn a full view. */
 export function RecipeSpread() {
   const n = recipePages.length;
-  const [label, setLabel] = useState(`Pages 1-2 of ${n}`);
+  const [label, setLabel] = useState(`Páginas 1-2 de ${n}`);
   const { ref, canPrev, canNext, scrollStep } = useScrollNav<HTMLDivElement>((t) => {
     const first = t.children[0] as HTMLElement | undefined;
     if (!first) return;
     const i = Math.round(t.scrollLeft / (first.getBoundingClientRect().width + columnGap(t, 14)));
-    setLabel(`Pages ${Math.min(i + 1, n - 1)}-${Math.min(i + 2, n)} of ${n}`);
+    setLabel(`Páginas ${Math.min(i + 1, n - 1)}-${Math.min(i + 2, n)} de ${n}`);
   });
   const turn = (dir: 1 | -1) => scrollStep(dir, (t) => t.clientWidth);
 
   return (
     <div>
-      <p className="swh">Swipe →</p>
+      <p className="swh">Desliza →</p>
       <div className="spread car" ref={ref}>
         {recipePages.map((p) => (
           <ZoomLink key={p.file} href={asset(p.file)}>
-            <img src={asset(p.file)} alt={`Page ${p.page} of the recipe book`} loading="lazy" width={1100} height={1556} />
+            <img src={asset(p.file)} alt={`Página ${p.page} del recetario`} loading="lazy" width={1100} height={1556} />
           </ZoomLink>
         ))}
       </div>
       <div className="spn">
-        <button type="button" data-d="-1" aria-label="Previous pages" disabled={!canPrev} onClick={() => turn(-1)}>
+        <button type="button" data-d="-1" aria-label="Páginas anteriores" disabled={!canPrev} onClick={() => turn(-1)}>
           ‹
         </button>
         <span>{label}</span>
-        <em className="sw">· swipe →</em>
-        <button type="button" data-d="1" aria-label="Next pages" disabled={!canNext} onClick={() => turn(1)}>
+        <em className="sw">· desliza →</em>
+        <button type="button" data-d="1" aria-label="Páginas siguientes" disabled={!canNext} onClick={() => turn(1)}>
           ›
         </button>
       </div>
-      <p className="more">Tap a page to see it full size.</p>
+      <p className="more">Toca una página para verla en grande.</p>
     </div>
   );
 }
 
-/** "Real pages from the book": a phone turns one page, a computer a screenful. */
+/** «Páginas reales del libro»: a phone turns one page, a computer a screenful. */
 export function RealPagesCarousel() {
   const { ref, canPrev, canNext, scrollStep } = useScrollNav<HTMLDivElement>();
   const turn = (dir: 1 | -1) =>
@@ -66,11 +66,11 @@ export function RealPagesCarousel() {
         ))}
       </div>
       <div className="spn lkn">
-        <button type="button" data-d="-1" aria-label="Previous pages" disabled={!canPrev} onClick={() => turn(-1)}>
+        <button type="button" data-d="-1" aria-label="Páginas anteriores" disabled={!canPrev} onClick={() => turn(-1)}>
           ‹
         </button>
-        <em className="sw">Swipe to see more pages →</em>
-        <button type="button" data-d="1" aria-label="Next pages" disabled={!canNext} onClick={() => turn(1)}>
+        <em className="sw">Desliza para ver más páginas →</em>
+        <button type="button" data-d="1" aria-label="Páginas siguientes" disabled={!canNext} onClick={() => turn(1)}>
           ›
         </button>
       </div>
@@ -86,10 +86,10 @@ export function ReviewsCarousel() {
 
   return (
     <div className="revs">
-      <div className="rv" tabIndex={0} role="region" aria-label="Reader reviews" ref={ref}>
+      <div className="rv" tabIndex={0} role="region" aria-label="Opiniones de los lectores" ref={ref}>
         {reviews.map((r) => (
           <figure key={r.name + r.place}>
-            <div className="st" aria-label="5 out of 5 stars">
+            <div className="st" aria-label="5 de 5 estrellas">
               ★★★★★
             </div>
             <blockquote>{r.quote}</blockquote>
@@ -101,11 +101,11 @@ export function ReviewsCarousel() {
         ))}
       </div>
       <div className="rvn">
-        <button type="button" data-d="-1" aria-label="Previous" disabled={!canPrev} onClick={() => turn(-1)}>
+        <button type="button" data-d="-1" aria-label="Anterior" disabled={!canPrev} onClick={() => turn(-1)}>
           ‹
         </button>
-        <em className="sw">Swipe to read more →</em>
-        <button type="button" data-d="1" aria-label="Next" disabled={!canNext} onClick={() => turn(1)}>
+        <em className="sw">Desliza para leer más →</em>
+        <button type="button" data-d="1" aria-label="Siguiente" disabled={!canNext} onClick={() => turn(1)}>
           ›
         </button>
       </div>

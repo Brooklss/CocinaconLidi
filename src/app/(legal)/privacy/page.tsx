@@ -1,37 +1,37 @@
 import { LegalShell, Mail, legalMetadata } from "@/components/sites/cocinaconconchi/legal-shell";
 import { BRAND } from "@/lib/config";
 
-export const metadata = legalMetadata("Privacy policy", "Privacy policy");
+export const metadata = legalMetadata("Política de privacidad", "Política de privacidad");
 
 export default function Page() {
   return (
-    <LegalShell title="Privacy policy">
+    <LegalShell title="Política de privacidad">
       <p>
-        Data controller: {BRAND}. Email: <Mail />.
+        Responsable del tratamiento: {BRAND}. Correo electrónico: <Mail />.
       </p>
-      <h2>What data we process</h2>
+      <h2>Qué datos tratamos</h2>
       <p>
-        When you buy, Payhip collects your payment details and gives us your name, email address, country and what you bought, so that we can deliver the book, help you and keep the records required by law. We do not see your card details.
-      </p>
-      <p>
-        Our hosting provider (Cloudflare) keeps the usual technical logs, such as your IP address, for security. This website does not use tracking cookies or show advertising. It only remembers, in your browser tab and while it is open, which video you came from and whether you have already closed the offer notice, so it does not show it to you again.
+        Cuando compras, Payhip recoge los datos de pago y nos facilita tu nombre, tu correo electrónico, tu país y lo que has comprado, para entregarte el libro, atenderte y llevar los registros que exige la ley. No vemos los datos de tu tarjeta.
       </p>
       <p>
-        To find out how many people visit the website we use Cloudflare Web Analytics, which counts visits anonymously and without cookies: it does not store your name, your email or anything that identifies you.
+        Nuestro proveedor de alojamiento (Cloudflare) guarda registros técnicos habituales, como la dirección IP, por seguridad. Esta web no usa cookies de seguimiento ni muestra publicidad. Solo recuerda, en la pestaña de tu navegador y mientras está abierta, de qué vídeo vienes y si ya has cerrado el aviso de la oferta, para no volver a mostrártelo.
       </p>
-      <h2>Why, and on what legal basis</h2>
       <p>
-        We use your data to fulfil the purchase contract (delivering the book and answering your questions) and to meet our legal, tax and accounting obligations.
+        Para saber cuántas personas visitan la web usamos Cloudflare Web Analytics, que cuenta las visitas de forma anónima y sin cookies: no guarda tu nombre, tu correo ni nada que te identifique.
       </p>
-      <h2>Who else processes it</h2>
+      <h2>Para qué y con qué base legal</h2>
       <p>
-        Payhip (payments and file delivery) and Cloudflare (hosting) process data on our behalf, with their own privacy safeguards, including the European Union’s standard contractual clauses when data leaves the EU. We never sell your data.
+        Usamos tus datos para cumplir el contrato de compra (entregarte el libro y atender tus consultas) y para cumplir nuestras obligaciones legales, fiscales y contables.
       </p>
-      <h2>How long</h2>
-      <p>We keep order data for as long as tax and accounting rules require, and then delete it.</p>
-      <h2>Your rights</h2>
+      <h2>Quién más los trata</h2>
       <p>
-        You can ask us to access, correct or delete your data, to restrict or object to its use, or to take it with you, by writing to <Mail />. If you think we are not handling it properly, you can complain to the Spanish Data Protection Agency (www.aepd.es).
+        Payhip (pagos y entrega de los archivos) y Cloudflare (alojamiento) tratan datos por nuestra cuenta, con sus propias garantías de privacidad, incluidas las cláusulas contractuales tipo de la Unión Europea cuando los datos salen de ella. Nunca vendemos tus datos.
+      </p>
+      <h2>Cuánto tiempo</h2>
+      <p>Guardamos los datos de los pedidos el tiempo que exige la normativa fiscal y contable, y después los borramos.</p>
+      <h2>Tus derechos</h2>
+      <p>
+        Puedes pedirnos acceder a tus datos, corregirlos, borrarlos, limitar u oponerte a su uso, o llevártelos, escribiendo a <Mail />. Si crees que no los tratamos bien, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).
       </p>
     </LegalShell>
   );

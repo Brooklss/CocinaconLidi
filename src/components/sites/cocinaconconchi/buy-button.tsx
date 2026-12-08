@@ -1,7 +1,7 @@
 import { CHECKOUT_URL, PRICE } from "@/lib/config";
 
-/** The orange pill used for every purchase on the page: "Get my recipe book · €40 €18". */
-export function BuyButton({ label = "Get my recipe book" }: { label?: string }) {
+/** The orange pill used for every purchase on the page: "Quiero mi recetario · 40 € 18 €". */
+export function BuyButton({ label = "Quiero mi recetario" }: { label?: string }) {
   return (
     <a className="pbtn" href={CHECKOUT_URL}>
       <span>{label}</span>

@@ -1,17 +1,17 @@
 import { LegalShell, Mail, legalMetadata } from "@/components/sites/cocinaconconchi/legal-shell";
 
-export const metadata = legalMetadata("Refunds", "Refunds");
+export const metadata = legalMetadata("Devoluciones", "Devoluciones");
 
 export default function Page() {
   return (
-    <LegalShell title="Refunds">
+    <LegalShell title="Devoluciones">
       <p>
-        The recipe book is a digital book delivered instantly. When you pay, you agree that the download starts at that moment, and so, as consumer law provides (article 103 m) of the consolidated text of the Spanish General Law for the Defence of Consumers and Users), once it has been delivered there is no right of withdrawal.
+        El recetario es un libro digital que se entrega al momento. Al pagar aceptas que la descarga empiece en ese momento, y por eso, como marca la ley de consumidores (artículo 103 m) del texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios), una vez entregado no hay derecho de desistimiento.
       </p>
       <p>
-        If the file won’t download, won’t open or is damaged, write to us at <Mail /> from the email address you paid with (or with your receipt) and we’ll sort it out. If we can’t fix it, we’ll refund your money to the same card or account you paid with.
+        Si el archivo no se descarga, no se abre o está dañado, escríbenos a <Mail /> desde el correo con el que pagaste (o con tu recibo) y te lo solucionamos. Si no pudiéramos solucionarlo, te devolvemos el dinero a la misma tarjeta o cuenta con la que pagaste.
       </p>
-      <p>This does not limit any of your rights as a consumer.</p>
+      <p>Esto no limita ninguno de tus derechos como consumidor.</p>
     </LegalShell>
   );
 }

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 /** Root layout of the legal pages: the source serves them with a different stylesheet and fonts. */
 export default function LegalLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth">
+    <html lang="es" data-scroll-behavior="smooth">
       <body className="big">{children}</body>
     </html>
   );

@@ -28,7 +28,7 @@ export function VideoMessage() {
       <button
         type="button"
         className="play vp"
-        aria-label="Play the video"
+        aria-label="Ver el vídeo"
         hidden={playing}
         onClick={() => {
           setControls(true);
@@ -40,7 +40,7 @@ export function VideoMessage() {
             <path d="M8 5v14l11-7z" />
           </svg>
         </i>
-        <span>Watch message</span>
+        <span>Ver mensaje</span>
       </button>
     </div>
   );

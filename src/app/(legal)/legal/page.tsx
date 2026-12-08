@@ -1,21 +1,21 @@
 import { LegalShell, Mail, legalMetadata } from "@/components/sites/cocinaconconchi/legal-shell";
 import { BRAND, SITE_HOST } from "@/lib/config";
 
-export const metadata = legalMetadata("Legal notice", "Legal notice");
+export const metadata = legalMetadata("Aviso legal", "Aviso legal");
 
 export default function Page() {
   return (
-    <LegalShell title="Legal notice" aiNote>
-      <h2>Website owner</h2>
+    <LegalShell title="Aviso legal" aiNote>
+      <h2>Titular del sitio web</h2>
       <p>
-        {BRAND}. Email: <Mail />.
+        {BRAND}. Correo electrónico: <Mail />.
       </p>
-      <h2>Activity</h2>
+      <h2>Actividad</h2>
       <p>
-        {SITE_HOST} presents and promotes digital cookbooks in PDF format. Sales are made by Payhip, which acts as the seller (registered merchant or “merchant of record”): it takes the payment, issues the invoice and applies the taxes. Its details appear in the payment window and on the invoice for each purchase.
+        {SITE_HOST} presenta y da a conocer libros digitales de cocina en formato PDF. La venta la realiza Payhip, que actúa como vendedor (comerciante registrado o «merchant of record»): cobra el pago, emite la factura y aplica los impuestos. Sus datos aparecen en la ventana de pago y en la factura de cada compra.
       </p>
-      <h2>Content</h2>
-      <p>The text and images on this site and in the books are protected by intellectual property law. They may not be copied or distributed without permission.</p>
+      <h2>Contenido</h2>
+      <p>Los textos e imágenes de este sitio y de los libros están protegidos por la propiedad intelectual. No se pueden copiar ni distribuir sin permiso.</p>
     </LegalShell>
   );
 }

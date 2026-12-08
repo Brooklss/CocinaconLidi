@@ -3,10 +3,15 @@
 Source: https://www.cocinaconconchi.com/ (inspected 2026-12-03). Static, hand-written HTML: one inline
 `<style>` per page plus small vanilla scripts; no framework, no external CSS/JS except Cloudflare Web Analytics.
 
-**Language:** the clone was first built with the source's exact Spanish copy (verified identical), then translated
-into English (2026-12-04): visible copy, alt text, aria labels, metadata, `lang="en"`, prices shown as `€18`.
-Layout, styles and behaviour are unchanged. Text baked into images (book covers and pages) and the video's audio
-remain Spanish.
+**Language:** the site uses the source's exact Spanish copy (an English translation was tried on 2026-12-04 and
+reverted on 2026-12-08). Verified identical to the live site apart from the brand ("Cocina con Lidi") and the cover.
+
+**Cover:** the book cover is `portada-despensa.webp` ("De la despensa a la mesa"), set once as `COVER_IMAGE` in
+`src/lib/config.ts` and used by the hero, sticky buy bar, offer popup, preload and JSON-LD. The source's
+`portada.jpg` / `cover-1.jpg` and the OG images are still in `public/` but no longer used on the page (OG still is).
+
+**Checkout:** Payhip by default. A Stripe scaffold is in place (`/api/checkout`, `/api/stripe/webhook`, `/gracias`,
+`src/lib/stripe.ts`, `.env.example`); set `NEXT_PUBLIC_CHECKOUT_PROVIDER=stripe` plus the Stripe keys to switch.
 
 ## Route map
 

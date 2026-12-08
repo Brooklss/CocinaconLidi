@@ -12,21 +12,31 @@ export function Mail() {
  * Shared frame of /legal, /privacy, /refund, /terms and the 404: sticky top bar, the document, the dark footer.
  * The top-bar anchors (#inside, #about, #faq, #buy) are kept exactly as the source has them.
  */
-export function LegalShell({ title, children, aiNote = false }: { title: string; children: ReactNode; aiNote?: boolean }) {
+export function LegalShell({
+  title,
+  children,
+  aiNote = false,
+  updated = true,
+}: {
+  title: string;
+  children: ReactNode;
+  aiNote?: boolean;
+  updated?: boolean;
+}) {
   return (
     <>
       <nav className="top">
         <div className="wrap">
           <Link className="brand" href="/">
-            {BRAND} · The recipe book
+            {BRAND} · El recetario
           </Link>
           <div className="links">
-            <Link href="/#inside">What’s included</Link>
-            <Link href="/#about">About Conchi</Link>
-            <Link href="/#faq">Questions</Link>
+            <Link href="/#inside">Qué incluye</Link>
+            <Link href="/#about">Sobre Conchi</Link>
+            <Link href="/#faq">Preguntas</Link>
           </div>
           <Link className="btn" href="/#buy">
-            Get the recipe book
+            Quiero el recetario
           </Link>
         </div>
       </nav>
@@ -35,28 +45,30 @@ export function LegalShell({ title, children, aiNote = false }: { title: string;
           <div className="kicker">{BOOK_TITLE}</div>
           <h1>{title}</h1>
           {children}
-          <p className="fine" style={{ marginTop: 40 }}>
-            Last updated: November 2026.
-          </p>
+          {updated && (
+            <p className="fine" style={{ marginTop: 40 }}>
+              Última actualización: noviembre de 2026.
+            </p>
+          )}
         </div>
       </main>
       <footer>
         <div className="wrap">
           <div className="fl">
-            <Link href="/terms">Terms of sale</Link>
-            <Link href="/privacy">Privacy</Link>
-            <Link href="/refund">Refunds</Link>
-            <a href={mailto()}>Contact</a>
+            <Link href="/terms">Condiciones de venta</Link>
+            <Link href="/privacy">Privacidad</Link>
+            <Link href="/refund">Devoluciones</Link>
+            <a href={mailto()}>Contacto</a>
           </div>
           <p>
-            © 2026 {BOOK_TITLE}. Seller: Payhip (merchant of record). Questions? <Mail />
+            © 2026 {BOOK_TITLE}. Vendedor: Payhip (merchant of record). ¿Dudas? <Mail />
           </p>
           <p className="fine" style={{ color: "#a99b88" }}>
-            For general information only. The food safety information follows the official recommendations in force when the book was written. Payment is handled by Payhip: we never see your card details.
+            Contenido divulgativo. Los datos de seguridad alimentaria siguen las recomendaciones oficiales vigentes al escribir el libro. El pago lo gestiona Payhip: nunca vemos los datos de tu tarjeta.
           </p>
           {aiNote && (
             <p className="fine" style={{ color: "#a99b88" }}>
-              Concepción Blázquez Nieto (“Conchi”) is a character created with artificial intelligence, as are her image and voice. The photographs of the dishes are also AI-generated. The recipes come from traditional Spanish cooking and were reviewed before publication.
+              Concepción Blázquez Nieto («Conchi») es un personaje creado con inteligencia artificial, igual que su imagen y su voz. Las fotografías de los platos también están generadas con inteligencia artificial. Las recetas son de la cocina tradicional española y se han revisado antes de publicarlas.
             </p>
           )}
         </div>

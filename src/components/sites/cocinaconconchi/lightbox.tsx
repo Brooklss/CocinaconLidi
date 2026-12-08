@@ -39,16 +39,16 @@ export function LightboxProvider({ children }: { children: ReactNode }) {
         className={src ? "lb on" : "lb"}
         id="lb"
         role="dialog"
-        aria-label="Recipe book page"
+        aria-label="Página del recetario"
         onClick={(e) => {
           if (e.target !== imgRef.current) close();
         }}
       >
-        <button type="button">✕ Close</button>
+        <button type="button">✕ Cerrar</button>
         {"\n"}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img ref={imgRef} src={src ?? undefined} alt="Recipe book page" />
-        <p className="lbh">To see it even bigger, spread two fingers on the page.</p>
+        <img ref={imgRef} src={src ?? undefined} alt="Página del recetario" />
+        <p className="lbh">Para verla aún más grande, separa dos dedos sobre la página.</p>
       </div>
     </LightboxContext.Provider>
   );

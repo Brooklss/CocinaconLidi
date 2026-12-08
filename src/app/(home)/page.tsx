@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 import { HomePage } from "@/components/sites/cocinaconconchi/home-page";
-import { BRAND, PRICE, SITE_URL, asset } from "@/lib/config";
+import { BRAND, COVER_IMAGE, PRICE, SITE_URL, asset } from "@/lib/config";
 
-const title = "Grandma Conchi's Recipe Book — 100 village recipes from the Sierra de Gredos";
+const title = "El recetario de la abuela Conchi — 100 recetas de pueblo de la Sierra de Gredos";
 const description =
-  "Cocido, lentils, tortilla, torrijas… 100 classic Castilian recipes, each with a photo, exact measurements and what to do if something goes wrong.";
+  "Cocido, lentejas, tortilla, torrijas… 100 recetas de la cocina castellana de siempre, con foto, medidas exactas y qué hacer si algo sale mal.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/" },
-  openGraph: { title, description, images: [asset("og-0f87db69.jpg")], locale: "en_GB", url: "/" },
+  openGraph: { title, description, images: [asset("og-0f87db69.jpg")], locale: "es_ES", url: "/" },
   twitter: { card: "summary_large_image" },
   other: { "og:type": "product" },
 };
@@ -18,10 +18,10 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Product",
-  name: "Grandma Conchi's Recipe Book",
+  name: "El recetario de la abuela Conchi",
   description,
-  image: [new URL(asset("cover-1.jpg"), SITE_URL).toString()],
-  brand: { "@type": "Brand", name: `${BRAND} · The recipe book` },
+  image: [new URL(asset(COVER_IMAGE), SITE_URL).toString()],
+  brand: { "@type": "Brand", name: `${BRAND} · El recetario` },
   offers: {
     "@type": "Offer",
     price: PRICE.amount,
