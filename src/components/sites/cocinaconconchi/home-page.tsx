@@ -96,7 +96,7 @@ function Message() {
         <VideoMessage />
         <div className="again">
           <h3>
-            Llévate hoy <em>el recetario de la abuela Conchi</em>
+            Llévate hoy <em>{BOOK_TITLE}</em>
           </h3>
           <div className="hintw">
             <span className="hint" aria-hidden="true">
@@ -314,7 +314,7 @@ function HowItArrives() {
             <div>
               <b>Importante</b>
               <p>
-                El recetario de la abuela Conchi es un libro digital en PDF: no recibirás un libro de papel por correo. Con la compra te llegan cinco archivos: el recetario, la chuleta de la cocina y los tres regalos (la guía de ahorro, el menú de 4 semanas y el calendario de temporada).
+                «{BOOK_TITLE}» es un libro digital en PDF: no recibirás un libro de papel por correo. Con la compra te llegan cinco archivos: el recetario, la chuleta de la cocina y los tres regalos (la guía de ahorro, el menú de 4 semanas y el calendario de temporada).
               </p>
             </div>
           </div>

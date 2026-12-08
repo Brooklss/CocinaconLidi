@@ -6,7 +6,8 @@ Source: https://www.cocinaconconchi.com/ (inspected 2026-12-03). Static, hand-wr
 **Language:** the site uses the source's exact Spanish copy (an English translation was tried on 2026-12-04 and
 reverted on 2026-12-08). Verified identical to the live site apart from the brand ("Cocina con Lidi") and the cover.
 
-**Cover:** the book cover is `portada-despensa.webp` ("De la despensa a la mesa"), set once as `COVER_IMAGE` in
+**Cover and title:** the book is now "De la despensa a la mesa" (`BOOK_TITLE` in `content.tsx`, used for every
+title mention). The cover is `portada-despensa.webp`, set once as `COVER_IMAGE` in
 `src/lib/config.ts` and used by the hero, sticky buy bar, offer popup, preload and JSON-LD. The source's
 `portada.jpg` / `cover-1.jpg` and the OG images are still in `public/` but no longer used on the page (OG still is).
 

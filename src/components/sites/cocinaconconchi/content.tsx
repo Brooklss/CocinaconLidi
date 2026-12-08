@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 /** Copy and media lists of https://www.cocinaconconchi.com/, verbatim and in source order. */
 
-export const BOOK_TITLE = "El recetario de la abuela Conchi";
+export const BOOK_TITLE = "De la despensa a la mesa";
 
 export const dishes: { file: string; name: string }[] = [
   { file: "plato-003-v.jpg", name: "Cocido castellano" },

@@ -6,7 +6,6 @@
 /** Company name shown in the footer, top bar, legal pages and structured data. */
 export const BRAND = "Cocina con Lidi";
 
-/** Payhip checkout for "El recetario de la abuela Conchi". Every buy button points here. */
 /** Payhip checkout (the live provider today). */
 export const PAYHIP_URL = "https://payhip.com/buy?link=jJHRT";
 

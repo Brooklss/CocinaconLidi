@@ -1,5 +1,6 @@
 import { LegalShell, Mail, legalMetadata } from "@/components/sites/cocinaconconchi/legal-shell";
 import { BRAND } from "@/lib/config";
+import { BOOK_TITLE } from "@/components/sites/cocinaconconchi/content";
 
 export const metadata = legalMetadata("Condiciones de venta", "Condiciones de venta");
 
@@ -8,7 +9,7 @@ export default function Page() {
     <LegalShell title="Condiciones de venta">
       <h2>Quién lo vende</h2>
       <p>
-        El recetario de la abuela Conchi se vende a través de Payhip, que actúa como vendedor (comerciante registrado o «merchant of record»): es quien te cobra, te emite la factura y aplica los impuestos. Sus datos aparecen en la ventana de pago y en la factura. El recetario y esta web son de {BRAND}. Correo electrónico: <Mail /> («nosotros»).
+        «{BOOK_TITLE}» se vende a través de Payhip, que actúa como vendedor (comerciante registrado o «merchant of record»): es quien te cobra, te emite la factura y aplica los impuestos. Sus datos aparecen en la ventana de pago y en la factura. El recetario y esta web son de {BRAND}. Correo electrónico: <Mail /> («nosotros»).
       </p>
       <h2>Qué compras</h2>
       <p>

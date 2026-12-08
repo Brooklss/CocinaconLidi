@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalShell } from "@/components/sites/cocinaconconchi/legal-shell";
 import { asset } from "@/lib/config";
+import { BOOK_TITLE } from "@/components/sites/cocinaconconchi/content";
 import "@/components/sites/cocinaconconchi/legal.css";
 
 export const metadata: Metadata = {
-  title: "Esta página no existe — El recetario de la abuela Conchi",
+  title: `Esta página no existe — ${BOOK_TITLE}`,
   description: "Esta página no existe",
   icons: { icon: { url: asset("favicon.svg"), type: "image/svg+xml" } },
 };
