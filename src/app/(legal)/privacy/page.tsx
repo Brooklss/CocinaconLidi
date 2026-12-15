@@ -11,7 +11,7 @@ export default function Page() {
       </p>
       <h2>Qué datos tratamos</h2>
       <p>
-        Cuando compras, Payhip recoge los datos de pago y nos facilita tu nombre, tu correo electrónico, tu país y lo que has comprado, para entregarte el libro, atenderte y llevar los registros que exige la ley. No vemos los datos de tu tarjeta.
+        Cuando compras, Gumroad recoge los datos de pago y nos facilita tu nombre, tu correo electrónico, tu país y lo que has comprado, para entregarte el libro, atenderte y llevar los registros que exige la ley. No vemos los datos de tu tarjeta.
       </p>
       <p>
         Nuestro proveedor de alojamiento (Cloudflare) guarda registros técnicos habituales, como la dirección IP, por seguridad. Esta web no usa cookies de seguimiento ni muestra publicidad. Solo recuerda, en la pestaña de tu navegador y mientras está abierta, de qué vídeo vienes y si ya has cerrado el aviso de la oferta, para no volver a mostrártelo.
@@ -25,7 +25,7 @@ export default function Page() {
       </p>
       <h2>Quién más los trata</h2>
       <p>
-        Payhip (pagos y entrega de los archivos) y Cloudflare (alojamiento) tratan datos por nuestra cuenta, con sus propias garantías de privacidad, incluidas las cláusulas contractuales tipo de la Unión Europea cuando los datos salen de ella. Nunca vendemos tus datos.
+        Gumroad (pagos y entrega de los archivos) y Cloudflare (alojamiento) tratan datos por nuestra cuenta, con sus propias garantías de privacidad, incluidas las cláusulas contractuales tipo de la Unión Europea cuando los datos salen de ella. Nunca vendemos tus datos.
       </p>
       <h2>Cuánto tiempo</h2>
       <p>Guardamos los datos de los pedidos el tiempo que exige la normativa fiscal y contable, y después los borramos.</p>

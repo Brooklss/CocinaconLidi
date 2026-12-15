@@ -61,10 +61,10 @@ export function LegalShell({
             <a href={mailto()}>Contacto</a>
           </div>
           <p>
-            © 2026 {BOOK_TITLE}. Vendedor: Payhip (merchant of record). ¿Dudas? <Mail />
+            © 2026 {BOOK_TITLE}. Vendedor: Gumroad (merchant of record). ¿Dudas? <Mail />
           </p>
           <p className="fine" style={{ color: "#a99b88" }}>
-            Contenido divulgativo. Los datos de seguridad alimentaria siguen las recomendaciones oficiales vigentes al escribir el libro. El pago lo gestiona Payhip: nunca vemos los datos de tu tarjeta.
+            Contenido divulgativo. Los datos de seguridad alimentaria siguen las recomendaciones oficiales vigentes al escribir el libro. El pago lo gestiona Gumroad: nunca vemos los datos de tu tarjeta.
           </p>
           {aiNote && (
             <p className="fine" style={{ color: "#a99b88" }}>

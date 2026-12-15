@@ -12,7 +12,7 @@ export default function Page() {
       </p>
       <h2>Actividad</h2>
       <p>
-        {SITE_HOST} presenta y da a conocer libros digitales de cocina en formato PDF. La venta la realiza Payhip, que actúa como vendedor (comerciante registrado o «merchant of record»): cobra el pago, emite la factura y aplica los impuestos. Sus datos aparecen en la ventana de pago y en la factura de cada compra.
+        {SITE_HOST} presenta y da a conocer libros digitales de cocina en formato PDF. La venta la realiza Gumroad, que actúa como vendedor (comerciante registrado o «merchant of record»): cobra el pago, emite la factura y aplica los impuestos. Sus datos aparecen en la ventana de pago y en la factura de cada compra.
       </p>
       <h2>Contenido</h2>
       <p>Los textos e imágenes de este sitio y de los libros están protegidos por la propiedad intelectual. No se pueden copiar ni distribuir sin permiso.</p>

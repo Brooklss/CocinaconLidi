@@ -1,10 +1,10 @@
-import { PAYHIP_URL, SITE_URL } from "@/lib/config";
+import { GUMROAD_URL, SITE_URL } from "@/lib/config";
 import { getStripe } from "@/lib/stripe";
 
 /**
  * GET /api/checkout: creates a Stripe Checkout Session for the recipe book and redirects the buyer to it.
  * The buy buttons only link here when NEXT_PUBLIC_CHECKOUT_PROVIDER=stripe. If Stripe is not configured yet,
- * buyers are sent to Payhip so a sale is never lost.
+ * buyers are sent to Gumroad so a sale is never lost.
  *
  * TODO (Stripe, to finish later):
  * - Create the product and a one-time EUR price in the Stripe dashboard and put its id in STRIPE_PRICE_ID.
@@ -15,8 +15,8 @@ export async function GET() {
   const stripe = getStripe();
   const price = process.env.STRIPE_PRICE_ID;
   if (!stripe || !price) {
-    console.warn("[checkout] Stripe is not configured (STRIPE_SECRET_KEY / STRIPE_PRICE_ID); sending the buyer to Payhip.");
-    return Response.redirect(PAYHIP_URL, 303);
+    console.warn("[checkout] Stripe is not configured (STRIPE_SECRET_KEY / STRIPE_PRICE_ID); sending the buyer to Gumroad.");
+    return Response.redirect(GUMROAD_URL, 303);
   }
 
   const session = await stripe.checkout.sessions.create({

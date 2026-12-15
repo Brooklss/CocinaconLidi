@@ -6,15 +6,15 @@
 /** Company name shown in the footer, top bar, legal pages and structured data. */
 export const BRAND = "Cocina con Lidi";
 
-/** Payhip checkout (the live provider today). */
-export const PAYHIP_URL = "https://payhip.com/buy?link=jJHRT";
+/** Gumroad product page for the recipe book (the live checkout). `wanted=true` opens it straight at the checkout step. */
+export const GUMROAD_URL = "https://cocinaconlidi.gumroad.com/l/eijlqf?wanted=true";
 
 /**
  * Which checkout the buy buttons open. Set NEXT_PUBLIC_CHECKOUT_PROVIDER=stripe (plus the Stripe keys in .env.example)
- * to send buyers through /api/checkout, which creates a Stripe Checkout Session. Anything else keeps Payhip.
+ * to send buyers through /api/checkout, which creates a Stripe Checkout Session. Anything else keeps Gumroad.
  */
-export const CHECKOUT_PROVIDER: "payhip" | "stripe" = process.env.NEXT_PUBLIC_CHECKOUT_PROVIDER === "stripe" ? "stripe" : "payhip";
-export const CHECKOUT_URL = CHECKOUT_PROVIDER === "stripe" ? "/api/checkout" : PAYHIP_URL;
+export const CHECKOUT_PROVIDER: "gumroad" | "stripe" = process.env.NEXT_PUBLIC_CHECKOUT_PROVIDER === "stripe" ? "stripe" : "gumroad";
+export const CHECKOUT_URL = CHECKOUT_PROVIDER === "stripe" ? "/api/checkout" : GUMROAD_URL;
 
 /** Contact address shown in the FAQ, legal pages and footers. */
 export const CONTACT_EMAIL = "info@cocinaconconchi.com";
@@ -25,7 +25,7 @@ export const CONTACT_SUBJECT = "Consulta sobre el recetario";
 export const mailto = (subject?: string) =>
   `mailto:${CONTACT_EMAIL}${subject ? `?subject=${encodeURIComponent(subject)}` : ""}`;
 
-export const YOUTUBE_URL = "https://www.youtube.com/@CocinaconConchi";
+export const YOUTUBE_URL = "https://www.youtube.com/@cocinaconlidi";
 
 /** Public origin of the deployed site: canonical URL, Open Graph URLs and JSON-LD. */
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.cocinaconconchi.com";

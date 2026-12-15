@@ -172,6 +172,6 @@ export const faqs: { q: string; a: string }[] = [
   },
   {
     q: "¿Cómo se paga?",
-    a: "Con tarjeta o PayPal. El cobro lo gestiona Payhip, una plataforma de pagos segura: nosotros nunca vemos los datos de tu tarjeta.",
+    a: "Con tarjeta o PayPal. El cobro lo gestiona Gumroad, una plataforma de pagos segura: nosotros nunca vemos los datos de tu tarjeta.",
   },
 ];

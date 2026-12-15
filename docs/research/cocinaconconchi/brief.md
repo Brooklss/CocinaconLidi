@@ -11,7 +11,7 @@ title mention). The cover is `portada-despensa.webp`, set once as `COVER_IMAGE` 
 `src/lib/config.ts` and used by the hero, sticky buy bar, offer popup, preload and JSON-LD. The source's
 `portada.jpg` / `cover-1.jpg` and the OG images are still in `public/` but no longer used on the page (OG still is).
 
-**Checkout:** Payhip by default. A Stripe scaffold is in place (`/api/checkout`, `/api/stripe/webhook`, `/gracias`,
+**Checkout:** Gumroad by default (`GUMROAD_URL`; the source's Payhip link was removed). A Stripe scaffold is in place (`/api/checkout`, `/api/stripe/webhook`, `/gracias`,
 `src/lib/stripe.ts`, `.env.example`); set `NEXT_PUBLIC_CHECKOUT_PROVIDER=stripe` plus the Stripe keys to switch.
 
 **Motion and mobile polish (2026-12-08):** `fx.css` + `scroll-fx.tsx` add scroll reveals (`data-rv` markers), a
